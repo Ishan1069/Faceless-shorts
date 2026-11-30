@@ -1,0 +1,28 @@
+{
+  "series": "mysteries",
+  "slug": "2026-11-30-the-flannan-isles-keepers",
+  "title": "The Flannan Isles Keepers",
+  "youtube_title": "Three Lighthouse Keepers Vanished From a Tiny Island in 1900 #shorts #mystery",
+  "caption": "The light went dark. The door was shut. Three men were simply gone. The Flannan Isles mystery has never been solved. 🌊 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","flannanisles"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, remote Scottish island 1900, stormy North Atlantic, grey winter light",
+  "motion": "dynamic",
+  "scenes": [
+    {"text": "In December 1900, a lighthouse off the coast of Scotland went dark, and its three keepers were never seen again.",
+     "image_prompt": "a stone lighthouse on a steep rocky island at night in a storm, its lamp unlit, crashing grey waves"},
+    {"text": "The light stood on Eilean Mor, a tiny cliff-walled island in the Flannan Isles, far out in the Atlantic.",
+     "image_prompt": "aerial view of a small green island with sheer cliffs surrounded by dark ocean, a lighthouse on top, mist"},
+    {"text": "On December 15th, a passing steamer noticed the lamp was not lit. Storms kept any help away for days.",
+     "image_prompt": "an old steamship on a rough night sea, a dark lighthouse silhouette on a distant island"},
+    {"text": "When the relief boat Hesperus finally arrived on December 26th, no one came down to meet it.",
+     "image_prompt": "an empty stone landing stair cut into a sea cliff, a small boat approaching through grey swell"},
+    {"text": "Relief keeper Joseph Moore climbed up alone. The gate and door were closed. The kitchen clock had stopped.",
+     "image_prompt": "a dim 1900 lighthouse kitchen, stopped wall clock, cold fireplace, a chair by a wooden table, no people"},
+    {"text": "Two sets of oilskins were gone. The third still hung on its hook, as if one man had run out without his coat.",
+     "image_prompt": "a single old yellow oilskin coat hanging on a wooden peg beside two empty pegs, lantern light"},
+    {"text": "At the west landing, storm damage reached high up the cliff. Investigators blamed a giant wave.",
+     "image_prompt": "a broken iron railing and twisted crane on a high sea cliff above a violent ocean, grey dawn"},
+    {"text": "But that was only a theory. No bodies were ever found. And no one knows why all three men left the light at once.",
+     "image_prompt": "a lonely lighthouse on a cliff at dusk with a single faint light in the window, fog rolling in"}
+  ]
+}
