@@ -1,0 +1,28 @@
+{
+  "series": "mysteries",
+  "slug": "2026-12-02-the-lost-colony-of-roanoke",
+  "title": "The Lost Colony of Roanoke",
+  "youtube_title": "115 Colonists Vanished and Left One Word Carved in a Post #shorts #mystery",
+  "caption": "In 1590 he came back to find his whole colony gone. All they left behind was one word. 🌲 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","lostcolony"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1580s coastal North Carolina, Elizabethan English settlers, misty sound and pine forest",
+  "motion": "dynamic",
+  "scenes": [
+    {"text": "In 1590, an Englishman returned to his colony in America and found that over a hundred people had vanished.",
+     "image_prompt": "a deserted wooden palisade fort in a misty coastal pine forest, 1500s, overgrown grass, grey sky, no people"},
+    {"text": "In 1587, about 115 settlers landed on Roanoke Island, in what is now North Carolina, led by governor John White.",
+     "image_prompt": "small 16th century sailing ships anchored off a low wooded island, rowboats heading to a sandy shore, overcast light"},
+    {"text": "That summer his granddaughter, Virginia Dare, became the first English child born in the Americas.",
+     "image_prompt": "a rough wooden cottage in a colonial settlement at dusk, warm candlelight in the window, pine trees around it"},
+    {"text": "Then White sailed home for supplies. War with Spain trapped him in England for three years.",
+     "image_prompt": "a lone galleon sailing away across a stormy grey Atlantic, a dark coastline fading behind it"},
+    {"text": "He finally landed in August 1590. The houses had been taken down. The settlement was silent.",
+     "image_prompt": "empty clearing with the outlines of dismantled houses, scattered timber and rusted armor in tall grass, fog"},
+    {"text": "On a tree, someone had carved three letters. C R O. On a gatepost, a single word. CROATOAN.",
+     "image_prompt": "close up of a weathered wooden post with the word carved deep into the bark, moss, dim forest light"},
+    {"text": "It was the name of a nearby island and its people. And there was no carved cross, the agreed sign of trouble.",
+     "image_prompt": "a narrow barrier island across dark water at dawn, low dunes and twisted trees, mist on the sound"},
+    {"text": "A storm stopped White from searching. He never returned. To this day, no one knows where the colonists went.",
+     "image_prompt": "a ship tossed by huge waves in a violent storm at night, lightning over a distant forested shore"}
+  ]
+}
