@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-03-the-lock-screen",
+  "title": "The Lock Screen",
+  "youtube_title": "Every Night My Lock Screen Changes to a Photo of Me Sleeping #shorts #scarystories",
+  "caption": "Every morning there's a new photo on my lock screen. Each one is taken a little closer. 😨 Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "Every morning this week, my phone's lock screen has been a new photo of me, asleep.",
+     "image_prompt": "a smartphone glowing on a dark nightstand, its screen showing a dim photo of a bed, cold blue light, bedroom at night"},
+    {"text": "I live alone. My phone has a passcode. And I never set a lock screen photo.",
+     "image_prompt": "a small quiet apartment at night, single bed, phone charging on a nightstand, moonlight through blinds"},
+    {"text": "Monday's picture was taken from the bedroom doorway. Tuesday's, from the foot of the bed.",
+     "image_prompt": "view from a dark doorway into a bedroom at night, a sleeping shape under blankets, grainy and dim"},
+    {"text": "Wednesday's was so close I could see my eyelashes. I changed the locks. I changed the passcode.",
+     "image_prompt": "a new brass deadbolt being installed on an apartment door, tools on the floor, harsh hallway light"},
+    {"text": "Last night I stayed awake, sitting up in bed with the lights on, phone face down in my hand.",
+     "image_prompt": "a bedroom with a single lamp on at night, blanket rumpled, a phone held face down, long shadows on the walls"},
+    {"text": "I must have dozed off around four. When I woke up, I turned my phone over.",
+     "image_prompt": "a hand turning over a smartphone in a dim bedroom at dawn, grey early light, sheets"},
+    {"text": "Today's photo wasn't of me sleeping. It was me sitting up in bed, lights on, phone in my hand.",
+     "image_prompt": "a phone screen showing a photo of a lit bedroom with a figure sitting up in bed, unsettling angle"},
+    {"text": "It was taken from below. From down low, at the edge of the mattress. From under my bed.",
+     "image_prompt": "dark view from under a bed looking out at a bedroom floor, a dangling blanket edge, faint lamp light, eerie"}
+  ]
+}
