@@ -6,3 +6,6 @@
 - 2026-11-25 — Four Minutes From Home — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=4931489379537338749
 - 2026-11-27 — The Extra Plate — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-8014855656016753981
 - 2026-11-30 — The Flannan Isles Keepers (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-8881865549517402948
+- 2026-12-02 — The Lost Colony of Roanoke (mysteries) — NOT posted: Metricool scheduling was blocked by a permission check; moved to 2026-12-04
+- 2026-12-03 — The Lock Screen — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-4143607121069913464
+- 2026-12-04 — The Lost Colony of Roanoke (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok), pre-scheduled on 2026-12-03 — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-1820636821895297525
