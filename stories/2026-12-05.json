@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-05-the-yard-sale-tape",
+  "title": "The Yard Sale Tape",
+  "youtube_title": "The Old Answering Machine Had a Message From Me #shorts #scarystories",
+  "caption": "The answering machine I bought at a yard sale had one message on it. It was my own voice. 📼 Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "I bought an old answering machine at a yard sale, and it still had one message on the tape.",
+     "image_prompt": "an old beige answering machine with a cassette tape sitting on a folding table at a yard sale, overcast grey afternoon, cardboard boxes"},
+    {"text": "The old man selling it swore he'd never recorded anything. He seemed relieved to see it go.",
+     "image_prompt": "a quiet suburban driveway yard sale at dusk, folding tables of old items, a lone figure standing far back by the garage, seen from behind"},
+    {"text": "At home, I plugged it in and pressed play. The voice on the tape was mine.",
+     "image_prompt": "close up of a finger pressing the play button on an old answering machine, a red light blinking, dark kitchen at night"},
+    {"text": "It said: if you're hearing this, don't open the door tonight. Whatever it sounds like, don't open it.",
+     "image_prompt": "the cassette inside an answering machine slowly turning, dim lamp light, dust in the air, ominous mood"},
+    {"text": "I laughed it off. Then, at midnight, someone knocked. Three slow knocks.",
+     "image_prompt": "a front door in a dark hallway at midnight, thin line of cold light under the door, a shadow of feet outside"},
+    {"text": "A voice said my name. It was my mother's voice. My mother lives four states away.",
+     "image_prompt": "a peephole view of an empty porch at night, porch light flickering, fog, nobody visible"},
+    {"text": "I didn't open the door. The knocking stopped at dawn. I went back to erase the tape.",
+     "image_prompt": "grey dawn light through a kitchen window, the answering machine on the counter, an exhausted hand reaching toward it"},
+    {"text": "There was a new message, recorded at 3 a.m. The old man's voice, whispering: it never takes no for an answer. Sell it fast.",
+     "image_prompt": "an answering machine display glowing with the number 2 in a dark room, a deep shadow stretching across the wall behind it, horror atmosphere"}
+  ]
+}
