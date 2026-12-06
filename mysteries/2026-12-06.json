@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-06-flight-19",
+  "title": "Flight 19",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "Five Navy Planes Vanished. Then the Rescue Plane Vanished Too #shorts #mystery",
+  "caption": "December 5, 1945: five Navy bombers vanished off Florida, and the plane sent to find them never came back either. ✈️ Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","flight19"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1945 US Navy aviation, Atlantic Ocean off Florida, stormy dusk",
+  "scenes": [
+    {"text": "In December 1945, five Navy bombers took off from Florida on a routine training flight, and never came home.",
+     "image_prompt": "five WWII TBM Avenger torpedo bombers flying in formation over a calm turquoise sea, 1945, afternoon sun, seen from a distance"},
+    {"text": "Flight 19 left Fort Lauderdale just after 2 p.m., with fourteen men aboard five Avenger torpedo bombers.",
+     "image_prompt": "a 1945 naval air station runway in Florida with propeller bombers lined up, palm trees, hazy afternoon light, no people close up"},
+    {"text": "Hours later, the flight leader radioed that both his compasses had failed. He believed they were over the Florida Keys.",
+     "image_prompt": "the cockpit of a WWII bomber with a spinning compass and analog gauges, grey ocean below through the canopy glass, dim light"},
+    {"text": "They weren't. Ground stations heard the planes drifting farther out over the Atlantic as fuel ran low and darkness fell.",
+     "image_prompt": "a 1940s radio room at night, glowing vacuum tube equipment, headphones resting on a desk, a large wall map of the Atlantic"},
+    {"text": "The last fragments of their radio calls faded out around 7 p.m.",
+     "image_prompt": "a vast dark stormy ocean under heavy clouds at dusk, whitecaps, no land in sight, ominous mood"},
+    {"text": "That evening, a flying boat with thirteen men took off to search for them. It vanished too.",
+     "image_prompt": "a large WWII PBM Mariner seaplane flying low over dark waves at night, its lights small against storm clouds"},
+    {"text": "A passing tanker reported flames on the water. But no wreckage of Flight 19 was ever confirmed.",
+     "image_prompt": "a distant orange glow of fire on a black night ocean, seen from the deck rail of an old cargo ship, smoke drifting"},
+    {"text": "Twenty-seven men, six aircraft, gone in one night. And to this day, nobody knows exactly where Flight 19 went down.",
+     "image_prompt": "an empty calm ocean at grey dawn, fog drifting over the water, a single seabird far away, haunting stillness"}
+  ]
+}
