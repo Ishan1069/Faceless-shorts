@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-07-the-snow-prints",
+  "title": "The Snow Prints",
+  "youtube_title": "Footprints Walked Up to My Door, But None Walked Away #shorts #scarystories",
+  "caption": "Fresh snow. Footprints leading up to my door. None leading away. And I live alone. ❄️ Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, cold blue winter moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "It snowed all night, and this morning there were footprints leading up to my front door, but none leading away.",
+     "image_prompt": "a single line of footprints in fresh deep snow leading up a path to the front door of a small house, pale blue dawn light, bare trees"},
+    {"text": "I live alone. The door was still locked, the chain still on.",
+     "image_prompt": "inside view of a front door with a brass chain lock fastened, cold light coming through frosted glass, dark hallway"},
+    {"text": "I searched every room and every closet. Nothing. I told myself it was a neighbor's prank.",
+     "image_prompt": "a dim bedroom closet door half open, flashlight beam cutting through darkness, winter coats hanging, empty"},
+    {"text": "The next morning, new prints. These circled the house and stopped right under my bedroom window.",
+     "image_prompt": "footprints in snow ending directly beneath a dark ground floor bedroom window of a house, frost on the glass, moonlight"},
+    {"text": "So that night, I set a camera on the porch and stayed up until three.",
+     "image_prompt": "a small security camera mounted on a snowy porch railing, red recording light glowing, snow falling at night, porch light"},
+    {"text": "On the footage, snow falls on an empty porch. Then the prints just appear, one by one. Nobody making them.",
+     "image_prompt": "grainy black and white security camera view of a snowy porch at night, footprints pressed into the snow with no one there, eerie"},
+    {"text": "I knelt beside them in the snow. They were my size. They had the exact tread of my boots.",
+     "image_prompt": "close up of a boot print in fresh snow next to a pair of worn winter boots, cold blue light, shadows"},
+    {"text": "This morning, there's only one set of prints. They start at my bed, they go out the front door, and my feet are freezing.",
+     "image_prompt": "wet melting snowy footprints on a wooden bedroom floor leading from an unmade bed toward an open front door, icy blue moonlight, horror atmosphere"}
+  ]
+}
