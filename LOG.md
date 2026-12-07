@@ -11,3 +11,4 @@
 - 2026-12-04 — The Lost Colony of Roanoke (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok), pre-scheduled on 2026-12-03 — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-1820636821895297525
 - 2026-12-05 — The Yard Sale Tape — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-1676882005195274580
 - 2026-12-06 — Flight 19 (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=2279170049741965619
+- 2026-12-07 — The Snow Prints — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=445932974818675688
