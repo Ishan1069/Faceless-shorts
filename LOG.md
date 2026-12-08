@@ -12,3 +12,4 @@
 - 2026-12-05 — The Yard Sale Tape — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-1676882005195274580
 - 2026-12-06 — Flight 19 (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=2279170049741965619
 - 2026-12-07 — The Snow Prints — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=445932974818675688
+- 2026-12-08 — The Wow! Signal (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-5743911163357409876
