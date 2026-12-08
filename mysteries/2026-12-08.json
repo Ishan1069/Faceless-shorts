@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-08-the-wow-signal",
+  "title": "The Wow! Signal",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "A Signal From Space Lasted 72 Seconds and Never Came Back #shorts #mystery",
+  "caption": "In 1977, a telescope in Ohio caught a signal from deep space so strong an astronomer wrote one word next to it. We've been listening ever since. 📡 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","wowsignal"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1970s Ohio observatory, night sky, vintage computer printouts",
+  "scenes": [
+    {"text": "In August 1977, a radio telescope in Ohio heard something from deep space that has never been heard again.",
+     "image_prompt": "a huge flat metal radio telescope field under a vast starry night sky in rural Ohio, 1970s, faint fog, lonely"},
+    {"text": "The telescope was called Big Ear, and it spent its nights listening for signals from other worlds.",
+     "image_prompt": "massive rectangular reflector radio telescope structure at night, steel framework silhouetted against the Milky Way"},
+    {"text": "On August 15th, for about seventy-two seconds, it picked up a burst of radio energy far stronger than anything around it.",
+     "image_prompt": "1970s computer room at night, blinking mainframe lights, reels of tape, glowing panel, empty chair"},
+    {"text": "Days later, volunteer astronomer Jerry Ehman was reading the printout. He circled six characters and wrote one word beside them: Wow!",
+     "image_prompt": "close view of an old dot matrix computer printout of columns of numbers and letters, a red pen circle on one column, desk lamp light"},
+    {"text": "The signal sat close to the natural frequency of hydrogen, the exact channel scientists guessed aliens might use to call out.",
+     "image_prompt": "a glowing blue hydrogen gas nebula drifting in deep space, faint radio waves rippling outward, cinematic"},
+    {"text": "It came from the direction of the constellation Sagittarius. Astronomers pointed telescopes back there again and again.",
+     "image_prompt": "night sky over a dark field with the dense star clouds of Sagittarius toward the center of the Milky Way, eerie stillness"},
+    {"text": "For almost fifty years, there has been nothing. Theories range from a flaring hydrogen cloud to a message we were never meant to miss.",
+     "image_prompt": "a lone modern radio dish pointing up at an empty starry sky at night, drifting mist, cold light"},
+    {"text": "And Big Ear itself is gone, torn down in 1998 to make room for a golf course. If they ever call again, it won't be listening.",
+     "image_prompt": "an empty misty golf course at night under a huge starry sky, rusted metal fragments half buried in grass, haunting"}
+  ]
+}
