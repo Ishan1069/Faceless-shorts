@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-09-the-covered-bridge",
+  "title": "The Covered Bridge",
+  "youtube_title": "Never Honk Three Times on This Bridge at Midnight #shorts #scarystories",
+  "caption": "Honk three times on the old covered bridge at midnight and something knocks back. I made it home... or did I? 🌉 Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "There's a legend in my town: honk three times on the old covered bridge at midnight, and something knocks back.",
+     "image_prompt": "an old wooden covered bridge over a dark river at midnight, fog drifting over the water, full moon behind bare trees"},
+    {"text": "Last Friday, my friends dared me to try it. Alone.",
+     "image_prompt": "a group of teenagers seen from behind standing beside cars at the edge of a dark country road, flashlights, misty night"},
+    {"text": "At midnight, I parked in the middle of the bridge, killed the headlights, and honked. Once. Twice. Three times.",
+     "image_prompt": "interior view from a car driver seat looking out the windshield into the pitch dark wooden tunnel of a covered bridge, dashboard glow"},
+    {"text": "Nothing. Just the river below and my own heartbeat. I laughed and started the car.",
+     "image_prompt": "a car parked alone inside a dark covered bridge, faint moonlight through gaps in the wooden planks, river glinting below"},
+    {"text": "Then, three slow knocks on the roof. Right above my head.",
+     "image_prompt": "looking up at the inside of a car roof headliner in darkness, faint dents in the fabric, dim red dashboard light, claustrophobic"},
+    {"text": "I floored it. I didn't look in the mirror until I was home in my driveway, doors locked.",
+     "image_prompt": "a car parked in a suburban driveway at night, headlights still on, house porch light glowing, empty street, fog"},
+    {"text": "I texted the group chat: Made it. You guys are jerks.",
+     "image_prompt": "a glowing phone screen in a dark car interior showing a messaging app, hands holding it, blurred dashboard lights, no readable text"},
+    {"text": "My best friend replied: What are you talking about? We're at the bridge. Your car is still parked in the middle. And someone is sitting in the driver's seat.",
+     "image_prompt": "a dark covered bridge at night seen from the road, a car parked in the middle with a shadowy silhouette in the driver seat, fog, moonlight, horror atmosphere"}
+  ]
+}
