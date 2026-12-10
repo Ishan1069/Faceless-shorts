@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-10-the-voynich-manuscript",
+  "title": "The Voynich Manuscript",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "The 600-Year-Old Book That No One On Earth Can Read #shorts #mystery",
+  "caption": "A medieval book full of plants that don't exist, written in a language no one has ever cracked. Not even wartime codebreakers. 📜 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","voynichmanuscript"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, medieval vellum manuscript, candlelit library, old parchment textures",
+  "scenes": [
+    {"text": "There is a book in a library at Yale that no one alive can read.",
+     "image_prompt": "a single ancient leather-bound book resting on a dark wooden table in a vast shadowy library, one beam of cold light falling on it"},
+    {"text": "In 1912, a rare book dealer named Wilfrid Voynich bought it, and it has carried his name ever since.",
+     "image_prompt": "an early twentieth century antique bookshop at dusk, stacks of old volumes, a gas lamp glowing, dust floating in the air"},
+    {"text": "Its roughly two hundred and forty pages are filled with a flowing script that matches no known language on Earth.",
+     "image_prompt": "close view of aged vellum pages covered in looping unfamiliar handwritten script in faded brown ink, no readable letters, candlelight"},
+    {"text": "It's packed with drawings of plants that botanists can't identify, strange star charts, and pipes of green water.",
+     "image_prompt": "old parchment page with hand painted drawings of bizarre unknown plants with twisted roots, faded green and red pigments"},
+    {"text": "An old letter claims Emperor Rudolf the Second once paid six hundred gold ducats for it.",
+     "image_prompt": "a candlelit Renaissance palace chamber, a heavy wooden chest spilling gold coins beside an old book, deep shadows"},
+    {"text": "Some of the best codebreakers of the Second World War tried to crack it. They all failed.",
+     "image_prompt": "a 1940s office at night, desk lamp, scattered papers with crossed out notes, a typewriter and a photograph of an old manuscript page"},
+    {"text": "Theories range from a lost natural language, to a cipher, to an elaborate medieval hoax.",
+     "image_prompt": "pages of an ancient manuscript drifting in the dark air of an empty stone hall, swirling fog, eerie glow"},
+    {"text": "But in 2009, carbon dating revealed the vellum was made in the early fifteenth century. Whoever wrote it, six hundred years later, it is still keeping its secret.",
+     "image_prompt": "the ancient manuscript closed on a stone pedestal in a dark library vault, a faint candle flickering out, haunting"}
+  ]
+}
