@@ -15,3 +15,4 @@
 - 2026-12-08 — The Wow! Signal (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-5743911163357409876
 - 2026-12-09 — The Covered Bridge — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=1562575470806058277
 - 2026-12-10 — The Voynich Manuscript (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=5447166675339919539
+- 2026-12-11 — The House-Sitting Rules — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=6663580779478466914
