@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-12-the-devils-footprints",
+  "title": "The Devil's Footprints",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "The Night Hoofprints Walked Over Rooftops Across England #shorts #mystery",
+  "caption": "In 1855, a whole English county woke up to hoofprints in the snow that went straight over houses, walls and rivers. No one ever explained them. ❄️ Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","devilsfootprints"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, Victorian England 1855, snowy Devon village at dawn, cold blue light",
+  "scenes": [
+    {"text": "In 1855, an English county woke up to find something had walked across it in the night.",
+     "image_prompt": "a quiet Victorian village blanketed in fresh snow at dawn, smoke rising from chimneys, a single line of strange marks crossing the snow"},
+    {"text": "On the night of February eighth, snow fell across south Devon. By morning, it was covered in tracks.",
+     "image_prompt": "snow falling at night over dark thatched cottages and an estuary, a lone gas lamp glowing, deep blue shadows"},
+    {"text": "They looked like small hooves, about four inches long, set in a single file line.",
+     "image_prompt": "close view of small horseshoe shaped hoof marks pressed into untouched snow in a single straight line, early morning light"},
+    {"text": "The trail ran through towns from Exmouth to Topsham, then across the estuary to Dawlish and Teignmouth.",
+     "image_prompt": "a wide frozen river estuary at dawn, misty marshes and distant church towers, a faint trail of marks vanishing across the snow"},
+    {"text": "Witnesses said it didn't go around anything. It went over snowy rooftops, along high walls, and over haystacks.",
+     "image_prompt": "a snow covered cottage roof with a line of small hoof prints running straight up and over the ridge, chimney smoke, grey sky"},
+    {"text": "Some locals armed themselves, and The Times reported the panic a week later.",
+     "image_prompt": "Victorian villagers seen from behind holding lanterns and old rifles at the edge of a snowy wood at dusk, faces hidden"},
+    {"text": "Theories included a badger, hopping wood mice, a loose balloon trailing its ropes, or a hoax.",
+     "image_prompt": "a ghostly hot air balloon drifting low over a snowy moonlit countryside, ropes dangling, fog below"},
+    {"text": "But no single animal could explain a trail some estimates put at up to a hundred miles. Whatever made it was never found.",
+     "image_prompt": "a line of hoof prints ending abruptly in the middle of an empty snowy field under a dark stormy sky, haunting"}
+  ]
+}
