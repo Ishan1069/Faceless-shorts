@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-13-the-fifth-window",
+  "title": "The Fifth Window",
+  "youtube_title": "My House Has One More Window Outside Than Inside #shorts #scarystories",
+  "caption": "From the street, my house has five upstairs windows. From the inside, it only has four. And tonight the fifth one lit up. 🪟 Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "From the outside, my house has five windows upstairs. From the inside, it only has four.",
+     "image_prompt": "a two-story suburban house at night in winter, five dark windows across the upper floor, snow on the roof and lawn, cold moonlight"},
+    {"text": "I noticed it last week while shoveling snow, and I counted three times to be sure.",
+     "image_prompt": "a snow shovel leaning against a porch railing, a snowy driveway at dusk, the upper windows of a house looming above"},
+    {"text": "Upstairs, between the bathroom and the guest room, there's an eight-foot stretch of wall. No door. Just old wallpaper.",
+     "image_prompt": "a long upstairs hallway with faded floral wallpaper, a suspiciously blank stretch of wall between two doors, a tape measure on the floor, dim light"},
+    {"text": "I knocked on it. Something on the other side knocked back. Twice.",
+     "image_prompt": "a hand-shaped shadow against old floral wallpaper in a dark hallway, a single bare bulb overhead, ominous atmosphere"},
+    {"text": "So I called the woman who sold me the house. She was quiet for a long time, then asked if the light was on yet.",
+     "image_prompt": "a smartphone glowing on a kitchen table at night, a cold cup of coffee beside it, dark kitchen window with snow outside"},
+    {"text": "I said no. She said, good. When it turns on, it's done waiting. Then she hung up.",
+     "image_prompt": "a dark kitchen at night, a phone face down on the table, the window showing falling snow, deep shadows"},
+    {"text": "I'm sitting in my car in the driveway now, engine running, staring up at the fifth window.",
+     "image_prompt": "view from inside a car windshield at night, dashboard glow, snowy driveway, a house with five dark upper windows ahead"},
+    {"text": "The light just came on. Someone is standing in it, waving at me, wearing the same pajamas I have on.",
+     "image_prompt": "a single glowing upstairs window on a dark snowy house at night, a dark silhouette of a person standing in it with one hand raised, horror movie atmosphere"}
+  ]
+}
