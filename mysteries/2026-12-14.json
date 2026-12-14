@@ -1,0 +1,30 @@
+{
+  "slug": "2026-12-14-the-carroll-a-deering",
+  "title": "The Carroll A. Deering",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "The Ghost Ship Found With Dinner Still Laid Out #shorts #mystery",
+  "caption": "In 1921, a five-masted schooner ran aground off North Carolina with her sails up, a meal laid out, and not one person aboard. 🌊 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","ghostship"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1921 North Carolina Outer Banks, stormy Atlantic, grey winter light",
+  "scenes": [
+    {"text": "In 1921, a ship ran aground off North Carolina with her sails up, and no one on board.",
+     "image_prompt": "a huge five masted wooden schooner stuck on a sandbar in rough grey surf, sails still set, no people visible, stormy winter sky"},
+    {"text": "She was the Carroll A. Deering, a five-masted schooner sailing home from Barbados.",
+     "image_prompt": "a five masted schooner under full sail on a calm tropical sea at sunset, 1920s, seen from a distance"},
+    {"text": "On January twenty-ninth, she passed the Cape Lookout lightship. A crewman, not an officer, called out that they had lost their anchors.",
+     "image_prompt": "a red lightship anchored in choppy water at dusk, a large schooner passing close by, figures on deck seen from far away, faces hidden"},
+    {"text": "Two days later, she was found stranded on the Diamond Shoals, the waters called the Graveyard of the Atlantic.",
+     "image_prompt": "aerial view of a stranded schooner on shallow shoals with white breakers all around, dark Atlantic ocean, overcast"},
+    {"text": "When rescuers finally boarded, the lifeboats were gone. So were the logbook, the navigation equipment, and the crew's belongings.",
+     "image_prompt": "an empty wooden ship deck in fog, davits hanging empty where lifeboats used to be, coiled ropes, no people"},
+    {"text": "In the galley, food was laid out, as if for a meal.",
+     "image_prompt": "a dim ship galley with plates of food and pots on an old iron stove, a lantern swinging, empty chairs, eerie light"},
+    {"text": "Theories included mutiny, pirates, and rum-runners. Herbert Hoover's Commerce Department ordered an inquiry, and federal agents investigated.",
+     "image_prompt": "1920s government office with stacks of files, a desk lamp, a nautical chart and a photograph of a ship pinned to a corkboard, no faces"},
+    {"text": "Even a message in a bottle claiming pirates took the ship turned out to be a hoax.",
+     "image_prompt": "a weathered glass bottle with a rolled paper note inside lying on a cold grey beach, waves behind"},
+    {"text": "No trace of the crew was ever found. The ship was dynamited where she lay, and the sea kept her secret.",
+     "image_prompt": "a distant explosion of water and splintered wood on a shoal at dawn, a broken schooner mast sinking, grey sea and sky"}
+  ]
+}
