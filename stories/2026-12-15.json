@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-15-the-advent-calendar",
+  "title": "The Advent Calendar",
+  "youtube_title": "Every Door On My Thrift-Store Advent Calendar Shows My House #shorts #scarystories",
+  "caption": "I paid two dollars for an old advent calendar. Every little door shows a painting of my house. And the paintings keep getting closer. 🎄 Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "Every door I open on my thrift-store advent calendar shows a tiny painting of my house.",
+     "image_prompt": "an antique paper advent calendar with twenty-four small numbered doors hanging on a dim wall, cracked old paint, candlelight, winter night"},
+    {"text": "I bought it for two dollars. Twenty-four little paper doors, the paint cracked and yellowed.",
+     "image_prompt": "a cluttered thrift store shelf at dusk, an old vintage advent calendar leaning among dusty knick-knacks, a handwritten price tag, dim fluorescent light"},
+    {"text": "Door one: my house in the snow. Cute. Door five: my kitchen, my red mug on the counter.",
+     "image_prompt": "close-up of a tiny painted scene behind an opened paper door, showing a small kitchen with a red mug on the counter, old brush strokes, warm candlelight"},
+    {"text": "Door nine: my bedroom. My blanket, my lamp. Painted from the corner, like someone was standing there.",
+     "image_prompt": "a dark bedroom seen from a high corner angle, a rumpled blanket and a bedside lamp, deep shadows, unsettling perspective"},
+    {"text": "Then the paintings started showing me. Asleep. Every night a little closer.",
+     "image_prompt": "a tiny old painting of a person asleep under a blanket seen from above, faceless and shadowed, cracked varnish, eerie moonlight"},
+    {"text": "Last night, door fourteen showed a tall, thin figure in my hallway, halfway to my bedroom.",
+     "image_prompt": "a long dark hallway at night with a bedroom door at the end, a tall thin shadowy silhouette standing halfway down, moonlight through a window"},
+    {"text": "This morning I tried to skip ahead. Every door was glued shut. Except one.",
+     "image_prompt": "hands prying at a small paper door on an antique advent calendar on a kitchen table, morning gray light, a butter knife beside it"},
+    {"text": "Door twenty-four was already open. It shows this calendar, hanging in someone else's thrift store. With a new price tag. Two dollars.",
+     "image_prompt": "a vintage advent calendar hanging on a dusty thrift store wall among old picture frames, a small new price tag dangling from it, dim cold light, empty store"}
+  ]
+}

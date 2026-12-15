@@ -83,6 +83,8 @@ def fetch_image(prompt, style, path, seed):
                 return True
         except Exception as e:
             sys.stderr.write(f"image retry {attempt}: {e}\n")
+            if "402" in str(e):  # Pollinations free tier: 1 image / 45 s per network
+                time.sleep(50); continue
         time.sleep(10 + attempt * 15)
     # fallback: dark gradient so the pipeline never stops
     sh(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
@@ -265,7 +267,7 @@ def main():
         ok = os.path.exists(img) and os.path.getsize(img) > 20000
         if not ok:
             ok = fetch_image(sc["image_prompt"], style, img, base_seed + i)
-            time.sleep(3)
+            time.sleep(46)  # respect Pollinations free-tier rate limit
         print(f"image {i}: {'ai' if ok else 'fallback'}", flush=True)
         if not ok:
             fallbacks.append(img)
