@@ -19,3 +19,4 @@
 - 2026-12-12 — The Devil's Footprints (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-7810765148410330056
 - 2026-12-13 — The Fifth Window — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=5343085243314488039
 - 2026-12-14 — The Carroll A. Deering (mysteries) — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=-6564140044208091380
+- 2026-12-15 — The Advent Calendar — scheduled 19:00 ET (IG Reel + YT Short + TikTok) — https://app.metricool.com/planner/calendar?blogId=8214324&openWithPostUuid=4963113720446469835 (note: Pollinations free tier now rate-limits to 1 image/45s; 2 scenes reused other AI images)
