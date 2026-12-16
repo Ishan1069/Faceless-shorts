@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-16-the-waratah",
+  "title": "The Waratah",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "A 500-Foot Liner Vanished Without a Trace in 1909 #shorts #mystery",
+  "caption": "In 1909, a brand-new ocean liner sailed out of Durban with 211 people aboard and was never seen again. One passenger got off first, because of a dream. 🌊 Follow for a new unsolved mystery.",
+  "hashtags": [
+    "unsolvedmysteries",
+    "mystery",
+    "history",
+    "creepy",
+    "truestory",
+    "unexplained",
+    "waratah"
+  ],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1909 Edwardian steamship era, South African coast, stormy Indian Ocean, grey light",
+  "scenes": [
+    {
+      "text": "In 1909, a brand-new ocean liner left South Africa with two hundred and eleven people aboard, and vanished.",
+      "image_prompt": "a large Edwardian passenger steamship with a single tall funnel sailing away into a dark stormy sea at dusk, seen from a distant harbor"
+    },
+    {
+      "text": "She was the Waratah, only on her second voyage, steaming from Durban to Cape Town.",
+      "image_prompt": "an Edwardian harbor at night with gas lamps, a big steamship moored at the quay with lit portholes, crates and ropes on the dock, no faces"
+    },
+    {
+      "text": "She carried no radio. Once she was over the horizon, no one could reach her.",
+      "image_prompt": "the bridge of an early 1900s steamship at night, brass telegraph and wheel, empty chair, rain on the windows, lantern light"
+    },
+    {
+      "text": "The next morning, another steamer traded signals with her by lamp. Then the Waratah pulled ahead and disappeared over the horizon.",
+      "image_prompt": "two steamships on a grey morning sea, a signal lamp flashing from one bridge, the larger ship pulling ahead toward the horizon"
+    },
+    {
+      "text": "She never reached Cape Town. Warships and steamers searched for months, across thousands of miles of ocean.",
+      "image_prompt": "a lone navy cruiser searching heavy grey ocean swells under storm clouds, spray over the bow, endless empty sea"
+    },
+    {
+      "text": "Not one lifeboat, not one confirmed piece of wreckage, was ever identified.",
+      "image_prompt": "an empty stretch of cold ocean at dawn, mist on the water, a single seabird, nothing on the horizon"
+    },
+    {
+      "text": "Decades later, one searcher spent over twenty years hunting the seabed. The wreck he found was a different ship.",
+      "image_prompt": "a ghostly sonar image style view of a sunken ship hull in murky green deep water, a diver's light beam cutting through darkness"
+    },
+    {
+      "text": "But one passenger had stepped off in Durban. He thought the ship felt top-heavy, and he'd dreamed of a man holding a long sword and a bloody rag.",
+      "image_prompt": "a lone man in an Edwardian coat and hat seen from behind, carrying a suitcase down a gangplank onto a foggy dock at night, the ship looming above"
+    },
+    {
+      "text": "He was the last person to walk away from the Waratah. Nobody else ever did.",
+      "image_prompt": "a huge dark steamship slipping into thick fog at sea, its lights fading one by one, eerie and silent"
+    }
+  ]
+}
