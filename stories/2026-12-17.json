@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-17-the-midnight-carolers",
+  "title": "The Midnight Carolers",
+  "youtube_title": "Carolers Sang At My Door At Midnight. My Neighbor Said The Porch Was Empty #shorts #scarystories",
+  "caption": "Five carolers sang at my door at midnight. My neighbor could see my porch. He said nobody was there. 🎶 Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie moonlight, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "Carolers sang at my front door last night, and my neighbor swears my porch was empty.",
+     "image_prompt": "a snowy front porch at midnight lit by a single dim porch light, a wreath on the wooden door, falling snow, deep shadows"},
+    {"text": "It was almost midnight. Five figures in long dark coats, singing a carol I had never heard before.",
+     "image_prompt": "five tall figures in long dark hooded coats standing in a row on a snowy porch, seen from behind, faces hidden, cold blue moonlight"},
+    {"text": "Their voices were perfect. Too perfect. Not one of them ever stopped to breathe.",
+     "image_prompt": "old paper songbooks held in gloved hands in the snow, breath-less cold night air, candle lanterns glowing faintly, shadows"},
+    {"text": "I reached for the handle, and my phone buzzed. My neighbor, across the street: who are you talking to? Your porch is empty.",
+     "image_prompt": "a hand holding a glowing phone in a dark hallway next to a front door handle, snow visible through frosted glass, eerie light"},
+    {"text": "I looked through the peephole. Five hoods. Still singing. Still not breathing.",
+     "image_prompt": "fisheye view through a door peephole of five dark hooded silhouettes on a snowy porch at night, distorted edges, no faces visible"},
+    {"text": "Then the words changed. Same melody, but now they were singing my name.",
+     "image_prompt": "a dark living room with a christmas tree, its lights flickering, the front door in the background, ominous shadows on the walls"},
+    {"text": "And after my name, four more names. Names I didn't know. The way you'd list a family.",
+     "image_prompt": "a row of five empty christmas stockings hanging from a dark fireplace mantel, plain red felt, dim ember glow"},
+    {"text": "I live alone.",
+     "image_prompt": "a single chair at a small kitchen table in a dark empty house, one mug, snow falling outside the window, lonely moonlight"},
+    {"text": "The singing outside stopped. And from the dark staircase behind me, four voices sang the last line.",
+     "image_prompt": "a dark wooden staircase rising into blackness inside a house at night, faint silhouettes of four figures standing on the steps, cold moonlight from a window"}
+  ]
+}
