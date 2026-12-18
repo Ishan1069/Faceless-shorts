@@ -1,0 +1,56 @@
+{
+  "slug": "2026-12-18-the-baychimo",
+  "title": "The Baychimo",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "Her Crew Abandoned Her in 1931. She Kept Sailing for 38 Years #shorts #mystery",
+  "caption": "In 1931 her crew left her for dead in the Arctic ice. For the next 38 years, people kept seeing her drift past. ❄️ Follow for a new unsolved mystery.",
+  "hashtags": [
+    "unsolvedmysteries",
+    "mystery",
+    "history",
+    "creepy",
+    "truestory",
+    "unexplained",
+    "ghostship"
+  ],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1930s Arctic Alaska coast, pack ice, small steel cargo steamer, cold blue-grey light",
+  "scenes": [
+    {
+      "text": "In 1931, a crew abandoned their ship in the Arctic ice. For the next thirty-eight years, she kept coming back.",
+      "image_prompt": "a small dark cargo steamship with one funnel trapped in jagged pack ice under a grey Arctic sky, no people, desolate"
+    },
+    {
+      "text": "She was the Baychimo, a Hudson's Bay Company steamer trading for furs along Canada's Arctic coast.",
+      "image_prompt": "a 1920s steel cargo steamer anchored off a remote snowy Arctic shoreline, wooden crates and fur bundles on deck, low sun"
+    },
+    {
+      "text": "That October, pack ice trapped her off Alaska. Most of the crew was flown out, but fifteen men built a shelter nearby to wait.",
+      "image_prompt": "a rough wooden hut on snowy tundra with a smoking chimney at dusk, a trapped ship visible far out in the ice behind it"
+    },
+    {
+      "text": "Then, in late November, a blizzard hit. When it cleared, the Baychimo was gone.",
+      "image_prompt": "a violent Arctic blizzard at night, swirling snow over ice, a faint ship silhouette almost erased by the storm"
+    },
+    {
+      "text": "The captain thought she had sunk. But days later, a hunter spotted her drifting about forty-five miles away.",
+      "image_prompt": "a lone hunter in fur parka seen from behind on an ice ridge, looking at a distant ghostly ship in the frozen sea"
+    },
+    {
+      "text": "The crew salvaged her most valuable furs, then left her to the ice for good.",
+      "image_prompt": "a small 1930s bush plane on skis parked on sea ice beside an abandoned steamship, bundles being carried, figures seen from far away"
+    },
+    {
+      "text": "She didn't sink. In 1933, a group boarded her, and a storm trapped them aboard for ten days.",
+      "image_prompt": "the dim frost-covered interior of an abandoned ship cabin, a lantern on a table, ice on the portholes, storm outside"
+    },
+    {
+      "text": "Sightings went on for decades. The last was in 1969, thirty-eight years later, still frozen in the ice.",
+      "image_prompt": "a rusted ghostly steamship locked in sea ice under a pale aurora, eerie and silent, rust streaks on the hull"
+    },
+    {
+      "text": "Alaska has searched for her since 2006. No one has ever found her wreck.",
+      "image_prompt": "a vast empty frozen Arctic sea at twilight, drifting ice floes and mist, no ship anywhere on the horizon"
+    }
+  ]
+}
