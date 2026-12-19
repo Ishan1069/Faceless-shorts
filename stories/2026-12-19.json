@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-19-the-office-party-photo",
+  "title": "The Office Party Photo",
+  "youtube_title": "There's a stranger in every photo of me... going back years #shorts #scarystories",
+  "caption": "Nobody at the office party knew who he was. Then I checked my old photos. Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror"],
+  "style": "dark cinematic digital painting, eerie low light, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "There's a man in the back of our office holiday party photo, and nobody knows who he is.",
+     "image_prompt": "a group of office workers posing at a holiday party with string lights, blurred, one tall dark figure standing alone at the very back of the room in shadow"},
+    {"text": "He's standing behind the coat rack, half in shadow, wearing a gray coat and holding his phone.",
+     "image_prompt": "a coat rack in a dim office corner with a tall man in a long gray coat partly hidden behind it, face in shadow, a phone glowing in his hand"},
+    {"text": "HR checked the guest list. Security checked the cameras. He never walked in.",
+     "image_prompt": "a security monitor wall in a dark room showing empty office hallways and a lobby, timestamps glowing, no people visible"},
+    {"text": "That night, I scrolled back through my own camera roll, just to be sure.",
+     "image_prompt": "a phone screen glowing in a dark bedroom showing a grid of old photos, a hand scrolling, cold blue light"},
+    {"text": "Last summer's barbecue. Gray coat, behind the fence, holding his phone.",
+     "image_prompt": "a sunny backyard barbecue scene with a wooden fence, and behind the fence a man in a gray coat standing very still, face hidden in shade"},
+    {"text": "My college graduation. Gray coat, last row of the bleachers.",
+     "image_prompt": "outdoor graduation ceremony with caps and gowns from behind, bleachers in the distance, one man in a gray coat alone in the top row"},
+    {"text": "Every photo of me, for eleven years. Same coat. Same age. Same phone in his hand.",
+     "image_prompt": "a desk covered in printed photographs spread out under a lamp, each with a small circled figure in the background, dark room"},
+    {"text": "Tonight I zoomed in on his phone screen in the party picture.",
+     "image_prompt": "extreme close-up of a blurry phone screen held by a gloved hand, pixelated glowing image on it, dark background"},
+    {"text": "It's a photo of me, asleep in my bed, taken from inside my closet.",
+     "image_prompt": "a dark bedroom seen through the slats of a slightly open closet door, a person asleep under blankets, moonlight through the window"}
+  ]
+}
