@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-21-the-longest-night",
+  "title": "The Longest Night",
+  "youtube_title": "My town has ONE rule on the longest night of the year #shorts #scarystories",
+  "caption": "Keep a light in every window until sunrise. Now I know why. Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror","wintersolstice"],
+  "style": "dark cinematic digital painting, cold winter night, eerie moonlight, deep shadows, muted blue palette, horror movie still",
+  "scenes": [
+    {"text": "In my grandfather's town, there's one rule for the longest night of the year: keep a light burning in every window until sunrise.",
+     "image_prompt": "old rural farmhouse in deep snow at night, a single warm lamp glowing in each window, dark sky with a pale full moon"},
+    {"text": "I inherited his farmhouse this fall, and I figured it was just a cozy old tradition.",
+     "image_prompt": "cozy old farmhouse kitchen interior at dusk, wooden table, antique brass oil lamps lined up on a windowsill, frost on the glass"},
+    {"text": "Around midnight, an ice storm killed the power. The whole road went black, except my windows, lit by his old oil lamps.",
+     "image_prompt": "a snowy country road at night with dark houses, only one farmhouse with glowing oil lamp windows, ice-covered power lines"},
+    {"text": "That's when I saw them crossing the snowy field: tall, thin shapes, walking slowly from house to house.",
+     "image_prompt": "wide snowy field under moonlight, several tall impossibly thin dark silhouettes walking in a line toward distant dark houses, mist"},
+    {"text": "At every dark window, they stopped and pressed close to the glass, like they were checking something.",
+     "image_prompt": "a tall thin dark silhouette leaning toward the dark window of a snow-covered house at night, seen from far away, moonlight"},
+    {"text": "One climbed my porch steps, looked straight at the lamp, and quietly moved on.",
+     "image_prompt": "view from inside a dark farmhouse looking through a frosted window past a glowing oil lamp, a tall dark shadowy shape on the snowy porch outside"},
+    {"text": "At dawn, I found Grandpa's note tucked under the lamp: The lights don't keep them out. They show which houses are still taken.",
+     "image_prompt": "close-up of an old folded handwritten paper note under a brass oil lamp on a wooden windowsill, pale blue dawn light, frost"},
+    {"text": "This morning, a new family was unpacking next door. And nobody on our road remembers who used to live there.",
+     "image_prompt": "neighboring snowy house in grey morning light, a moving truck and cardboard boxes in the driveway, figures seen from far behind, unsettling calm"}
+  ]
+}
