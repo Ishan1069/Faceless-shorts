@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-22-the-dancing-plague-of-1518",
+  "title": "The Dancing Plague of 1518",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "In 1518 an Entire City Couldn't Stop Dancing #shorts #mystery",
+  "caption": "In the summer of 1518, one woman started dancing in the street. She couldn't stop. Then hundreds joined her. 💃 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","dancingplague"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, medieval Strasbourg 1518, half-timbered houses, narrow cobblestone streets, torchlight",
+  "scenes": [
+    {"text": "In the summer of 1518, a whole city started dancing, and nobody could make it stop.",
+     "image_prompt": "crowd of silhouetted figures in medieval clothing dancing wildly in a narrow cobblestone street at dusk, half-timbered houses, dust in the air"},
+    {"text": "In July, in Strasbourg, a woman known as Frau Troffea stepped into the street and began to dance.",
+     "image_prompt": "a lone woman in a long 16th century dress seen from behind, arms raised, dancing alone in an empty cobblestone street under hot summer haze"},
+    {"text": "There was no music. No celebration. She danced for days, until her feet bled.",
+     "image_prompt": "worn leather medieval shoes on blood-stained cobblestones, harsh sunlight, long shadows, empty street"},
+    {"text": "Within a week, dozens of others had joined her. By some accounts, the number grew to hundreds.",
+     "image_prompt": "wide view of a medieval town square filled with many swaying figures in period clothing, a cathedral spire in the haze behind them"},
+    {"text": "City leaders believed the cure was more dancing. They built a stage and hired musicians to keep them moving.",
+     "image_prompt": "a rough wooden stage in a medieval square with drummers and pipers playing, exhausted figures dancing in front, torchlight"},
+    {"text": "Later chronicles claim some dancers collapsed and died, though historians still debate how many.",
+     "image_prompt": "figures collapsed on the cobblestones at night beside a guttering torch, others still dancing in the background as blurred shapes"},
+    {"text": "Finally, the dancers were taken to a mountain shrine of Saint Vitus, and the plague slowly faded.",
+     "image_prompt": "a small stone chapel on a forested mountainside at dawn, a procession of people climbing the path, mist"},
+    {"text": "Theories include poisoned bread mold, or a mass panic born of famine and fear. But no one knows why they simply couldn't stop.",
+     "image_prompt": "a loaf of dark moldy rye bread on a rough wooden table beside a candle, a window showing a dark medieval street outside"}
+  ]
+}
