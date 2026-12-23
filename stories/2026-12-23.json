@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-23-you-arrived-home",
+  "title": "You Arrived Home",
+  "youtube_title": "My doorbell camera says I just got home. I'm already in bed. #shorts #scarystories",
+  "caption": "My doorbell app says I just arrived home. I've been in bed for hours. Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror","doppelganger"],
+  "style": "dark cinematic digital painting, eerie night lighting, cold blue tones, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "At 3 a.m., my doorbell camera sent me a notification: You arrived home. I've been in bed since ten.",
+     "image_prompt": "a smartphone glowing on a nightstand in a dark bedroom at night, rumpled bed sheets, blue screen light, digital clock on the nightstand"},
+    {"text": "I live alone, so I opened the live feed, expecting a glitch.",
+     "image_prompt": "dark bedroom at night, a hand holding a glowing phone under the blanket, faint blue light on the pillow, shadowy room"},
+    {"text": "On my porch, someone in my coat was unlocking my front door, with my keys.",
+     "image_prompt": "grainy black and white security camera view from above a front porch at night, a person in a long dark coat seen from behind unlocking the door, porch light"},
+    {"text": "I grabbed my keys from the nightstand. They were right there.",
+     "image_prompt": "close-up of a ring of house keys lying on a wooden nightstand next to a lamp, dark bedroom, cold moonlight from a window"},
+    {"text": "Downstairs, the front door opened, and my own voice called out, Hey, I'm home.",
+     "image_prompt": "view from the top of a dark staircase looking down into a dim hallway, the front door slightly open, cold blue night light spilling in"},
+    {"text": "I locked myself in my bedroom and called 911, whispering my address.",
+     "image_prompt": "a locked bedroom door at night seen from inside, a chair wedged under the doorknob, thin line of light under the door"},
+    {"text": "The dispatcher went quiet. Then she said, An officer is already there. You called us ten minutes ago, saying a stranger was hiding upstairs.",
+     "image_prompt": "red and blue police lights flashing across the outside of a suburban house at night, a police car in the driveway, wet street"},
+    {"text": "Now there's a knock on my bedroom door. And a voice that sounds exactly like mine is telling the officer, That's them. That's the one pretending to live here.",
+     "image_prompt": "a closed bedroom door in a dark hallway, the shadows of two figures visible in the light beneath the door, flashlight glow, ominous"}
+  ]
+}
