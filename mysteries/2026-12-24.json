@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-24-amelia-earharts-last-flight",
+  "title": "Amelia Earhart's Last Flight",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "Amelia Earhart's Last Radio Call Still Has No Answer #shorts #mystery",
+  "caption": "July 2, 1937. Her last words on the radio were a set of numbers. Then the Pacific went silent. ✈️ Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","ameliaearhart"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1930s aviation, endless Pacific Ocean, vintage silver twin-engine airplane",
+  "scenes": [
+    {"text": "The most famous pilot in the world flew into the Pacific in 1937, and was never seen again.",
+     "image_prompt": "a silver 1930s twin-engine airplane seen from far away, tiny above a vast dark ocean under heavy clouds"},
+    {"text": "Amelia Earhart was trying to fly around the world. Only the Pacific stood between her and the finish.",
+     "image_prompt": "an old paper world map on a wooden desk with a route drawn in pencil across the oceans, a brass compass, warm lamp light"},
+    {"text": "On July 2nd, she and her navigator, Fred Noonan, left New Guinea for Howland Island, a speck of land barely two miles long.",
+     "image_prompt": "a tiny flat sandy island alone in an enormous empty ocean seen from high above, morning haze"},
+    {"text": "A Coast Guard ship, the Itasca, waited there, listening for her radio.",
+     "image_prompt": "a 1930s coast guard cutter anchored off a low island at dawn, a radio operator's headphones and equipment glowing inside the cabin"},
+    {"text": "Her voice came through, worried. We must be on you, but cannot see you. Gas is running low.",
+     "image_prompt": "a vintage radio receiver with a glowing dial in a dark ship cabin, a pencil and a handwritten log sheet beside it"},
+    {"text": "Her last confirmed message: We are on the line 157 337. Then, silence.",
+     "image_prompt": "static-filled empty sky over grey ocean waves, no airplane in sight, ominous clouds"},
+    {"text": "The largest sea search of its time found nothing. Theories range from a crash at sea, to castaways on a remote island, to capture.",
+     "image_prompt": "navy ships and seaplanes searching a vast grey ocean from above, tiny wakes on dark water"},
+    {"text": "In 1940, bones were found on lonely Nikumaroro Island. They were measured, then lost. And she has never been found.",
+     "image_prompt": "a deserted tropical atoll beach at dusk with a shipwreck rusting on the reef, a single weathered campfire ring in the sand"}
+  ]
+}
