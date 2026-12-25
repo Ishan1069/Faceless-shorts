@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-25-the-last-present",
+  "title": "The Last Present",
+  "youtube_title": "There's a present under our tree in my handwriting. I didn't wrap it. #shorts #scarystories",
+  "caption": "The tag was in my handwriting and said: Open when everyone is asleep. I shouldn't have. Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror","christmashorror"],
+  "style": "dark cinematic digital painting, warm Christmas lights in a dark room, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "There's one present under our tree with my name on it, written in my own handwriting, and I never wrapped it.",
+     "image_prompt": "a single small wrapped present with a paper gift tag under a dark Christmas tree, colored string lights glowing, living room at night"},
+    {"text": "The tag says: Open when everyone is asleep. My mom laughed and said I was pranking myself.",
+     "image_prompt": "close-up of a handwritten paper gift tag tied with red ribbon on a gift box, warm candle light, blurred Christmas lights in the background"},
+    {"text": "But it's my handwriting. The loop on my Y. The slant I've had since third grade.",
+     "image_prompt": "an old school notebook page with cursive handwriting next to a gift tag on a wooden table, dim lamp light, shadows"},
+    {"text": "Christmas night, the house goes quiet. I sit by the blinking tree, and I pull the ribbon.",
+     "image_prompt": "hands untying a red ribbon on a wrapped present on a living room carpet, the Christmas tree lights blinking, the rest of the room in darkness"},
+    {"text": "Inside is a phone. Scratched, cracked, in my case. It unlocks with my passcode.",
+     "image_prompt": "a cracked old smartphone lying in torn wrapping paper inside an open gift box, screen glowing in a dark room, Christmas lights reflected on the glass"},
+    {"text": "There's one video on it, recorded tonight at 2:14 a.m. The clock on the wall says 2:13.",
+     "image_prompt": "a round wall clock showing 2:13 in a dark living room lit only by Christmas tree lights, long shadows on the wall"},
+    {"text": "It's filmed from the hallway. It shows me, kneeling by the tree. And something tall, stepping out from behind it.",
+     "image_prompt": "grainy phone video view from a dark hallway into a living room, a small figure kneeling by a glowing Christmas tree seen from behind, a tall thin dark shape behind the tree"},
+    {"text": "The last frame is a hand, my hand, writing a new gift tag.",
+     "image_prompt": "a pale hand holding a pen writing on a blank paper gift tag, a roll of Christmas wrapping paper nearby, dark eerie lighting"},
+    {"text": "And right now, behind me in the hallway, I hear a phone start recording.",
+     "image_prompt": "a dark empty hallway at night, faint glow of a phone screen in the shadows, Christmas lights glowing at the far end, ominous"}
+  ]
+}
