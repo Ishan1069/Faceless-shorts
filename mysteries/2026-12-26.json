@@ -1,0 +1,28 @@
+{
+  "slug": "2026-12-26-percy-fawcett-lost-city-z",
+  "title": "Percy Fawcett and the Lost City of Z",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "He Walked Into the Amazon Looking for a Lost City and Never Came Out #shorts #mystery",
+  "caption": "1925. A famous explorer went looking for a lost city in the Amazon. His last letter said not to worry. 🌿 Follow for a new unsolved mystery.",
+  "hashtags": ["unsolvedmysteries","mystery","history","creepy","truestory","unexplained","lostcityofz"],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1920s expedition, dense Amazon rainforest, misty jungle river",
+  "scenes": [
+    {"text": "In 1925, a famous explorer walked into the Amazon to find a lost city, and never walked out.",
+     "image_prompt": "three tiny figures with backpacks walking into a wall of enormous misty jungle trees, seen from far behind"},
+    {"text": "Percy Fawcett was a British officer and surveyor who had mapped the Brazilian jungle for years.",
+     "image_prompt": "an old hand-drawn map of jungle rivers on a camp table, a brass compass, a pith helmet and an oil lamp"},
+    {"text": "He was convinced an ancient city lay hidden there. He called it simply, Z.",
+     "image_prompt": "overgrown stone ruins swallowed by giant roots and vines deep in a foggy rainforest, shafts of pale light"},
+    {"text": "He set out with his son Jack and Jack's friend, Raleigh Rimell, into the Mato Grosso.",
+     "image_prompt": "a dugout canoe on a dark winding jungle river at dawn, mist on the water, dense trees on both banks"},
+    {"text": "On May 29th, from a place they named Dead Horse Camp, Fawcett wrote to his wife: You need have no fear of any failure.",
+     "image_prompt": "a handwritten letter and a fountain pen on a wooden crate inside a canvas tent, lantern light, jungle shadows outside"},
+    {"text": "It was the last anyone ever heard from them.",
+     "image_prompt": "an abandoned campsite in the jungle, a collapsed canvas tent and a cold fire pit under heavy fog"},
+    {"text": "Search parties followed for decades. Theories range from illness, to starvation, to a hostile encounter, to choosing never to return.",
+     "image_prompt": "a line of lanterns moving through a dark rainforest at night, seen from above through the canopy"},
+    {"text": "In 1951, bones said to be Fawcett's were handed over. Tests showed they weren't his. The jungle kept its secret.",
+     "image_prompt": "a weathered wooden box on a riverbank at dusk, endless dark jungle behind it, mist rising from the water"}
+  ]
+}
