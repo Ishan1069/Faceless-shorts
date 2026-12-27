@@ -1,0 +1,26 @@
+{
+  "slug": "2026-12-27-the-thank-you-card",
+  "title": "The Thank-You Card",
+  "youtube_title": "I got a thank-you card for a gift I never gave. From apartment 4B. #shorts #scarystories",
+  "caption": "The card thanked me for my spare key. I never gave anyone a key. Follow for a new scary story every day.",
+  "hashtags": ["scarystories","horrortok","creepy","horrorstories","storytime","scary","horror","apartmenthorror"],
+  "style": "dark cinematic digital painting, dim apartment at night, cold streetlight and warm lamp contrast, deep shadows, muted palette, horror movie still",
+  "scenes": [
+    {"text": "The day after Christmas, I got a thank-you card for a gift I never gave.",
+     "image_prompt": "a cream envelope sticking out of a metal apartment mailbox in a dim building lobby, flickering fluorescent light, leftover tinsel on the wall"},
+    {"text": "It's signed: Your neighbor in 4B. My building only has three floors. I'm in 3B, on the top.",
+     "image_prompt": "an open handwritten greeting card on a kitchen counter next to an apartment door key, a lamp casting long shadows, night"},
+    {"text": "Inside, it says: Thank you for the spare key. It fits perfectly.",
+     "image_prompt": "close-up of a brass apartment key lying on a handwritten card, warm lamp light, dark background"},
+    {"text": "I called my landlord. He said no one has ever asked for a copy of my key.",
+     "image_prompt": "a phone glowing on a dark kitchen table beside an envelope, window behind showing a snowy city street under orange streetlights"},
+    {"text": "That night, I wedged a chair under my doorknob and slept with every light on.",
+     "image_prompt": "a wooden chair wedged under the doorknob of an apartment front door, a deadbolt locked, bright lamp light in a narrow entryway"},
+    {"text": "At 3 a.m., I heard slow footsteps on the ceiling above my bed. There's nothing above me but the roof.",
+     "image_prompt": "a dark bedroom ceiling seen from the bed, faint shadows moving across it, a bedside lamp glowing, ominous atmosphere"},
+    {"text": "This morning, the chair was still under the knob. And there was a second card on my kitchen table.",
+     "image_prompt": "a second envelope lying alone on a kitchen table in pale morning light, an apartment door with a chair still wedged under its handle in the background"},
+    {"text": "It says: Thank you for the chair. Now nobody else can get in.",
+     "image_prompt": "a dark open closet door in an apartment hallway, a faint pale shape standing deep in the shadows inside, eerie dim light"}
+  ]
+}
