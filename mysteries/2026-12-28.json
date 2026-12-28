@@ -1,0 +1,52 @@
+{
+  "slug": "2026-12-28-phaistos-disc",
+  "title": "The Phaistos Disc",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "A 3,500-Year-Old Message Nobody on Earth Can Read #shorts #mystery",
+  "caption": "1908. A clay disc stamped with 45 strange symbols was dug out of a palace on Crete. More than a century later, no one can read it. 🏺 Follow for a new unsolved mystery.",
+  "hashtags": [
+    "unsolvedmysteries",
+    "mystery",
+    "history",
+    "creepy",
+    "truestory",
+    "unexplained",
+    "phaistosdisc"
+  ],
+  "style": "dark cinematic digital painting, desaturated, documentary still, ancient Crete, Bronze Age palace ruins, early 1900s archaeological dig, lantern light",
+  "scenes": [
+    {
+      "text": "In 1908, archaeologists pulled a message out of the ground that no one alive can read.",
+      "image_prompt": "a dusty excavation trench in ancient stone ruins at dusk, a single oil lantern glowing beside a half-buried round clay object"
+    },
+    {
+      "text": "Italian archaeologist Luigi Pernier was digging in the ruins of the Minoan palace of Phaistos, on the island of Crete.",
+      "image_prompt": "vast ancient stone palace ruins on a hillside above a valley under a stormy sky, early 1900s wooden ladders and tools"
+    },
+    {
+      "text": "In an underground room, he found a disc of fired clay, about the size of a small plate.",
+      "image_prompt": "a dark underground stone chamber, a round fired clay disc resting in the dirt, lit by a narrow shaft of light"
+    },
+    {
+      "text": "Both sides were covered in a spiral of 241 symbols. Heads, birds, ships, a fish, a plumed figure.",
+      "image_prompt": "close-up of a round flat terracotta clay disc covered in small stamped pictograph symbols arranged in a spiral, lying on dark cloth, warm side light"
+    },
+    {
+      "text": "And they weren't carved. They were pressed in with stamps, 45 different ones, like movable type, thousands of years early.",
+      "image_prompt": "ancient carved stamps lying on a stone workbench beside soft wet clay, flickering firelight, deep shadows"
+    },
+    {
+      "text": "It's usually dated to around 1700 BC. Yet those stamps have never been found, and the script appears nowhere else on Earth.",
+      "image_prompt": "an empty ancient stone storeroom with clay jars, dust drifting through a beam of pale light"
+    },
+    {
+      "text": "Theories call it a prayer, a calendar, a story, a game board, and some even suspect a forgery.",
+      "image_prompt": "a cluttered scholar's desk at night with old books, magnifying glass and sketches of spiral symbols, candlelight"
+    },
+    {
+      "text": "It sits in a museum in Heraklion today. Someone once stamped those words with care. We still have no idea what they say.",
+      "image_prompt": "a round flat terracotta clay disc with a spiral of tiny symbols displayed alone in a glass museum case, dark empty gallery, one cold spotlight from above"
+    }
+  ]
+}
