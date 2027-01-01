@@ -1,0 +1,52 @@
+{
+  "slug": "2027-01-01-beale-ciphers",
+  "title": "The Beale Ciphers",
+  "series": "mysteries",
+  "motion": "dynamic",
+  "youtube_title": "Three Coded Pages Point to a Buried Treasure. Only One Was Ever Cracked #shorts #mystery",
+  "caption": "Three pages of numbers. One was cracked and described a buried fortune in Virginia. The other two have defeated codebreakers for over a century. 🗝️ Follow for a new unsolved mystery.",
+  "hashtags": [
+    "unsolvedmysteries",
+    "mystery",
+    "history",
+    "creepy",
+    "truestory",
+    "unexplained",
+    "bealeciphers"
+  ],
+  "style": "dark cinematic digital painting, desaturated, documentary still, 1800s rural Virginia, candlelight, old paper and ink, Blue Ridge mountains",
+  "scenes": [
+    {
+      "text": "Somewhere in Virginia, a fortune may still be buried, and the map is written in a code no one can break.",
+      "image_prompt": "a dark forest floor in the Blue Ridge mountains at night with moonlight falling on a patch of disturbed earth, mist between the trees"
+    },
+    {
+      "text": "In 1885, a pamphlet in Lynchburg told the story of a man named Thomas J. Beale.",
+      "image_prompt": "an old yellowed printed pamphlet lying on a wooden desk beside a candle and an inkwell, 1800s, dim warm light"
+    },
+    {
+      "text": "It claimed that in 1822, Beale left a locked iron box with an innkeeper, Robert Morriss, and rode away. He never came back.",
+      "image_prompt": "a small locked iron box sitting on the counter of a dim 1820s country inn, a lantern glowing, an open door to a dark road outside"
+    },
+    {
+      "text": "Years later, Morriss opened it. Inside were three pages covered in nothing but numbers.",
+      "image_prompt": "three old handwritten pages filled with rows of numbers spread on a table under candlelight, an opened iron box beside them"
+    },
+    {
+      "text": "The second page was cracked. Each number pointed to a word in the Declaration of Independence.",
+      "image_prompt": "an old parchment document on a desk with a quill pen and a sheet of scribbled numbers beside it, candlelight, deep shadows"
+    },
+    {
+      "text": "It described gold, silver and jewels buried in Bedford County, about four miles from Buford's, worth tens of millions of dollars today.",
+      "image_prompt": "a rotted wooden chest half buried in dark soil with a faint glint of gold coins inside, lantern light in a night forest"
+    },
+    {
+      "text": "The other two pages, said to reveal the exact location and the owners, have never been solved.",
+      "image_prompt": "a single old page of handwritten numbers pinned to a wall in a dark room, a magnifying glass and scattered notes below it"
+    },
+    {
+      "text": "Treasure hunters have dug across the county for over a century. Many believe the whole story is a hoax. But no one has ever proven it.",
+      "image_prompt": "a lone shovel stuck in a freshly dug hole on a misty Virginia hillside at dawn, mountains fading into fog behind"
+    }
+  ]
+}
